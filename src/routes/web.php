@@ -75,7 +75,7 @@ Route::middleware('auth')->group(function () {
     */
 
     Route::get('/dashboard', [AdminController::class, 'dash'])
-        ->name('dashboard');
+        ->name('dash');
 
 
     /*

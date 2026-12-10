@@ -43,7 +43,7 @@ class LoginController extends Controller
 
             // Vai para a página solicitada ou dashboard
             return redirect()
-                ->intended(route('dashboard'));
+                ->intended(route('dash'));
         }
 
 

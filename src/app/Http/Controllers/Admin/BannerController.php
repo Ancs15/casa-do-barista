@@ -198,7 +198,7 @@ Class BannerController extends Controller {
 
             return redirect()
                 ->back()
-                ->with('erro', ' Não foi possível atualizar o banner. Tente novamente mais tarde!');
+                ->with('erro', ' Não foi possível atualizar o banner. Tente novamente mais tarde!' . $erro->getMessage());
 
         }
 
@@ -232,7 +232,7 @@ Class BannerController extends Controller {
 
             return redirect()
                 ->back()
-                ->with('erro', ' Não foi possível alterar o status do banner. Tente novamente mais tarde!');
+                ->with('erro', ' Não foi possível alterar o status do banner. Tente novamente mais tarde! ');
 
         }
 

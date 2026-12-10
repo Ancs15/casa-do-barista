@@ -12,7 +12,7 @@ Class Produto extends Model {
     public $timestamps = true;
 
     const CREATED_AT = 'data_criacao_produto';
-    const UPDATE_AT = 'data_atualizacao_produto';
+    const UPDATED_AT = 'data_atualizacao_produto';
 
     protected $fillable = [
         'nome_produto',
